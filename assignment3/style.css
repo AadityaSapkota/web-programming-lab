@@ -1,0 +1,132 @@
+/* ===== Base styles (phone layout first) ===== */
+
+/* padding and border are counted inside the width of every element */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* font with fallbacks, page colour and no default outer space */
+body {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  background-color: #eef2f7;
+  color: #222222;
+  line-height: 1.5;
+}
+
+/* dark blue header banner with centred white text */
+header {
+  background-color: #1e3a5f;
+  color: #ffffff;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* reduces the space around the main heading */
+h1 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+/* section and card headings use the banner colour */
+h2,
+h3 {
+  color: #1e3a5f;
+}
+
+/* space around the page content */
+main {
+  padding: 0.75rem;
+}
+
+/* ===== Navigation (Flexbox) ===== */
+
+/* phone: links are stacked in a column and centred */
+nav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* white links without underline, with space around the text */
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+}
+
+/* hover effect (also shown when a link is selected with the keyboard) */
+nav a:hover,
+nav a:focus {
+  background-color: #ffffff;
+  color: #1e3a5f;
+}
+
+/* ===== Gallery (Grid) ===== */
+
+/* phone: cards are in one column with a gap between them */
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+}
+
+/* card with border, rounded corners and padding */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #d0d7e2;
+  border-radius: 8px;
+  padding: 0.5rem;
+}
+
+/* picture fits its card (same idea as Bootstrap's img-fluid) */
+.card img {
+  display: block;
+  max-width: 100%;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;   /* all pictures get the same shape */
+  object-fit: cover;     /* crops the photo instead of stretching it */
+  border-radius: 4px;
+}
+
+/* tighter spacing for the card title and sentence */
+.card h3 {
+  margin: 0.5rem 0 0;
+  font-size: 1rem;
+}
+
+.card p {
+  margin: 0.25rem 0;
+  font-size: 0.9rem;
+}
+
+/* ===== Footer ===== */
+
+/* light blue footer with centred contact line */
+footer {
+  background-color: #d9e2f2;
+  text-align: center;
+  padding: 0.5rem;
+}
+
+/* ===== Wider screens: 768px and above ===== */
+/* written after the normal rules so that it overrides them */
+
+@media (min-width: 768px) {
+
+  /* links sit in a row with a gap */
+  nav {
+    flex-direction: row;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  /* creates three columns of equal width */
+  .cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

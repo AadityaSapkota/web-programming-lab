@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- character set so that all symbols display correctly -->
+  <meta charset="UTF-8">
+  <!-- viewport tag: makes the page use the real width of the device -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Favourite Places</title>
+  <!-- link to the external style sheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- page banner: main heading, tagline and navigation -->
+  <header>
+    <h1>My Favourite Places</h1>
+    <p>Six places in Nepal I would love to visit again</p>
+
+    <!-- each link jumps to the section with the matching id -->
+    <nav>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- About section: a short paragraph -->
+    <section id="about">
+      <h2>About this page</h2>
+      <p>This page is a small photo gallery. It rearranges itself to fit phones, tablets and laptops.</p>
+    </section>
+
+    <!-- Gallery section: six cards -->
+    <section id="gallery">
+      <h2>Gallery</h2>
+
+      <!-- parent div of the cards: the grid layout is applied here -->
+      <div class="cards">
+
+        <!-- card 1 -->
+        <article class="card">
+          <img src="images/abc.jpg" alt="Annapurna Base Camp with snowy peaks around it">
+          <h3>Annapurna Base Camp</h3>
+          <p>A high trekking camp at about 4,130 m, surrounded by snowy Annapurna peaks.</p>
+        </article>
+
+        <!-- card 2 -->
+        <article class="card">
+          <img src="images/dptn.jpg" alt="Open meadows of the Dhorpatan valley">
+          <h3>Dhorpatan</h3>
+          <p>A valley known for its open meadows and Nepal's only hunting reserve.</p>
+        </article>
+
+        <!-- card 3 -->
+        <article class="card">
+          <img src="images/lumbini.jpg" alt="Lumbini, the birthplace of Lord Buddha">
+          <h3>Lumbini</h3>
+          <p>The birthplace of Lord Buddha.</p>
+        </article>
+
+        <!-- card 4 -->
+        <article class="card">
+          <img src="images/rara.jpg" alt="Blue water of Rara Lake with hills behind">
+          <h3>Rara Lake</h3>
+          <p>The largest lake in Nepal, with clear blue water, in Mugu district.</p>
+        </article>
+
+        <!-- card 5 -->
+        <article class="card">
+          <img src="images/sauraha.jpg" alt="Sauraha near Chitwan National Park">
+          <h3>Sauraha, Chitwan</h3>
+          <p>The gateway to Chitwan National Park, known for its wildlife.</p>
+        </article>
+
+        <!-- card 6 -->
+        <article class="card">
+          <img src="images/tilicho.jpg" alt="Tilicho Lake surrounded by mountains">
+          <h3>Tilicho Lake</h3>
+          <p>A lake in Manang, one of the highest in the world.</p>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- footer: the Contact link in the header jumps here -->
+  <footer id="contact">
+    <p>Contact: student@example.com</p>
+  </footer>
+
+</body>
+</html>
